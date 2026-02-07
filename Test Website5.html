@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Valley Exports</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* General Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7fff2;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #2e7d32, #66bb6a);
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+header img {
+    max-width: 180px;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+/* Navigation */
+nav {
+    background: #1b5e20;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+/* Sections */
+section {
+    padding: 40px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h2 {
+    color: #2e7d32;
+    margin-bottom: 15px;
+}
+
+/* Products Grid */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.product-box {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.product-box img {
+    width: 100%;
+    border-radius: 8px;
+    height: 160px;
+    object-fit: cover;
+}
+
+/* Facebook Updates */
+.facebook-section {
+    background: #e8f5e9;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* Contact Section */
+.contact-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #2e7d32;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1b5e20;
+}
+
+/* Footer */
+footer {
+    background: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .contact-box {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" alt="Happy Valley Exports Logo">
+    <h1>Happy Valley Exports</h1>
+    <p>Premium Local Produce Exported Worldwide</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#facebook">Updates</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Happy Valley Exports is a Fiji-based exporter specializing in premium
+        local fruits and vegetables, kava, handmade spices, pickles and frozen products.
+        We work closely with local farmers to ensure quality, freshness,
+        and compliance with international export standards.
+    </p>
+    <p>
+        We proudly supply international markets and are committed to
+        reliability, consistency and customer satisfaction.
+    </p>
+</section>
+
+<section id="products">
+    <h2>Our Products</h2>
+
+    <div class="products">
+
+        <div class="product-box">
+            <img src="fruits.jpg.jpg" alt="Fresh Fruits and Vegetables">
+            <h3>Fresh Fruits & Vegetables</h3>
+            <p>Seasonal, farm-fresh produce sourced locally.</p>
+        </div>
+
+        <div class="product-box">
+            <img src="kava.png" alt="Kava">
+            <h3>Kava</h3>
+            <p>High-quality dried and powdered kava for export.</p>
+        </div>
+
+        <div class="product-box">
+            <img src="pickles.png" alt="Handmade Pickles">
+            <h3>Handmade Pickles & Spices</h3>
+            <p>Traditional recipes prepared using local ingredients.</p>
+        </div>
+
+        <div class="product-box">
+            <img src="dalo.png" alt="Frozen Products">
+            <h3>Frozen Products</h3>
+            <p>Frozen fruits and vegetables prepared and stored under strict quality controls.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="facebook">
+    <h2>Latest Updates</h2>
+
+    <div class="facebook-section">
+        <p>
+            Follow us on Facebook for shipment updates, product photos,
+            and behind-the-scenes content from Happy Valley Exports.
+        </p>
+
+        <p>
+            👉 <a href="https://www.facebook.com/happyvalleyexports" target="_blank">
+            Visit our Facebook Page
+            </a>
+        </p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <div class="contact-box">
+        <div>
+            <h3>Get in Touch</h3>
+            <p><strong>Address:</strong> Valley Rd, Sigatoka</p>
+            <p><strong>Phone:</strong> +679 902 1303</p>
+            <p><strong>Email:</strong> happyvalleyexports@gmail.com</p>
+        </div>
+
+        <div>
+            <h3>Send Us a Query</h3>
+
+            <form action="mailto:happyvalleyexports@gmail.com" method="post" enctype="text/plain">
+                <input type="text" name="Name" placeholder="Your Name" required>
+                <input type="email" name="Email" placeholder="Your Email" required>
+                <textarea name="Message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+
+            <p style="font-size: 12px;">
+                * This will open your email app to send the message.
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Happy Valley Exports | Exporting Quality Worldwide</p>
+</footer>
+
+</body>
+</html>
